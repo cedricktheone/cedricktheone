@@ -8,11 +8,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=cedricktheone&label=Profile%20views&color=0e75b6&style=flat" alt="cedricktheone" /> </p>
 
-- 🌱 I’m currently learning **php,asp.net,android,Programmation client/serveur**
+- 🌱 I’m currently learning **rust,laravel**
 
 - 📝 connect with me [https://www.linkedin.com/in/cedrick-cyusa-ishema-217232289/](https://www.linkedin.com/in/cedrick-cyusa-ishema-217232289/)
 
-- 💬 Ask me about **javascript,python,Kotlin and Application security**
+- 💬 Ask me about **javascript,python,java and Application security**
 
 - 📫 How to reach me **cyusacedrickishema@gmail.com**
 
